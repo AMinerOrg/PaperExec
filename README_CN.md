@@ -1,6 +1,6 @@
 # PaperExec · 论文复现插件
 
-[English](README.md) | 简体中文 · [GitHub](https://github.com/AMinerOrg/PaperExec) · v0.0.1
+[English](README.md) | 简体中文
 
 PaperExec 是一款支持 **Claude Code、Codex CLI 和 ZCode** 的论文复现插件，也提供可选的本地 Web 工作台 [Studio](#安装并启动-studio-前端)。
 
@@ -8,7 +8,6 @@ PaperExec 是一款支持 **Claude Code、Codex CLI 和 ZCode** 的论文复现�
 
 **引用结果前请核查：** AI 可能误读指标，插件也不自带独立评测器。交付检查通过不等于论文结论得到验证；请对照原文核查数据划分、指标单位和原始输出。
 
-技术报告（PDF）：待发布
 
 **快速导航：** [从零安装宿主](#从零安装宿主) · [安装插件](#安装插件) · [卸载插件](#卸载插件) · [安装并启动 Studio 前端](#安装并启动-studio-前端) · [第一次使用](#第一次使用) · [输入与输出](#输入与输出) · [实验对比](#实验对比) · [更多文档](#更多文档) · [更新计划](#更新计划) · [引用](#引用)
 
