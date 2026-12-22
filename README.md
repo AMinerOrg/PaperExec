@@ -1,6 +1,6 @@
 # PaperExec · Research Paper Reproduction Plugin
 
-English | [简体中文](README_CN.md) · [GitHub](https://github.com/AMinerOrg/PaperExec) · v0.0.1
+English | [简体中文](README_CN.md)
 
 PaperExec is a plugin for **Claude Code, Codex CLI, and ZCode** that helps you reproduce research results. It also offers an optional local web interface, [Studio](#install-and-start-studio).
 
@@ -8,7 +8,6 @@ Describe the result you want to reproduce. The assistant collects the paper and 
 
 **Before citing a result:** The assistant can misread a metric, and the plugin has no independent evaluator. Passing a delivery check does not verify a paper's findings. Check the data split and metric units against the paper, and check the reported values against the raw output.
 
-Technical report (PDF): not yet published.
 
 **Contents:** [Install a host](#install-a-host) · [Install the plugin](#install-the-plugin) · [Uninstall the plugin](#uninstall-the-plugin) · [Install and start Studio](#install-and-start-studio) · [First run](#first-run) · [Inputs and outputs](#inputs-and-outputs) · [Benchmarks](#benchmarks) · [More guides](#more-guides) · [Roadmap](#roadmap) · [Citation](#citation)
 
