@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaperExec task contract",
+  "type": "object",
+  "required": ["version", "status", "profile", "required_outputs", "success_conditions"],
+  "properties": {
+    "version": {"const": 1},
+    "status": {"enum": ["draft", "ready"]},
+    "profile": {"type": "string"},
+    "objective_source": {"type": "string"},
+    "authoritative_documents": {"type": "array", "items": {"type": "string"}},
+    "required_outputs": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "success_conditions": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

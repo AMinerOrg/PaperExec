@@ -1,0 +1,104 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Monitor",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -X utf8 -c \"import os,runpy; runpy.run_path(os.path.join(os.environ['CLAUDE_PLUGIN_ROOT'],'hooks','paperexec_hook.py'),run_name='__main__')\" claude-code",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

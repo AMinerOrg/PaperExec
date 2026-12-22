@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaperExec run manifest",
+  "type": "object",
+  "required": ["version", "run_id", "command", "returncode", "timed_out", "stdout", "stderr", "artifacts"],
+  "properties": {
+    "version": {"const": 1},
+    "run_id": {"type": "string"},
+    "claim_ids": {"type": "array", "items": {"type": "string"}},
+    "command": {"type": "array", "items": {"type": "string"}},
+    "returncode": {"type": "integer"},
+    "timed_out": {"type": "boolean"},
+    "error_type": {"type": "string"},
+    "stdout": {"type": "string"},
+    "stderr": {"type": "string"},
+    "artifacts": {"type": "array", "items": {"type": "object"}}
+  },
+  "additionalProperties": true
+}

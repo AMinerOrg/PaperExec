@@ -1,0 +1,18 @@
+This is a bounded PaperExec continuation session in the SAME workspace and
+original total task budget, after a failed model session. The plugin already
+saved a minimal failure report and preserved existing deliverables.
+
+First read the short failure receipt, existing code, registered jobs and evidence.
+Use the installed paperexec CLI resume command to bind this new session. Preserve
+completed work; do not duplicate running jobs or restart the task from scratch.
+If the scientific contract is still draft, read the relevant paper and task
+requirements, then complete the goals, plan and evidence requirements honestly.
+You may continue research and run necessary experiments within the remaining
+budget. A local blocker applies only to its declared experiments/claims; do not
+repeat the blocked action, and continue independent work when possible.
+
+Save evidence and supported results incrementally. Preserve valid values and
+the prior report; append corrections and failure context. Never invent missing
+results or treat filling all values with null as successful recovery. Allow the
+reserved landing time for packaging. Do not change model, authentication,
+permissions, task identity or recovery controls to extend this attempt.

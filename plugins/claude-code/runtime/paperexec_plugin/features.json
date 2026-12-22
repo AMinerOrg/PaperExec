@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "features": {
+    "budget_facts": true,
+    "execution_smoke": true,
+    "protocol_audit": true,
+    "experiment_diagnosis": true,
+    "evidence_preservation": true
+  },
+  "limits": {
+    "repair_attempts_per_episode": 2,
+    "repair_seconds_per_attempt": 120,
+    "preserve_file_bytes": 1048576,
+    "preserve_batch_bytes": 8388608
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 3,
+  "id": "continue-then-land-v3",
+  "continuation": {
+    "max_attempts": 1,
+    "max_seconds": 43200,
+    "min_seconds": 120,
+    "max_model_turns": 128,
+    "max_upstream_attempts": 256
+  },
+  "transport": {
+    "retries": 2,
+    "backoff_seconds": 0.8,
+    "max_backoff_seconds": 8,
+    "respect_retry_after": true
+  },
+  "session": {
+    "max_attempts": 1,
+    "max_seconds": 600,
+    "reserve_fraction": 0.1,
+    "max_model_turns": 16,
+    "max_upstream_attempts": 16
+  }
+}

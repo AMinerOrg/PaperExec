@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "improvements": {
+    "wait": true,
+    "skills": true,
+    "resume": true
+  }
+}

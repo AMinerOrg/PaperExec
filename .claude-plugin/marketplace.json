@@ -1,0 +1,11 @@
+{
+  "name": "paperexec",
+  "owner": {"name": "AMinerOrg"},
+  "metadata": {"description": "PaperExec: evidence-backed reproduction of scientific papers."},
+  "plugins": [{
+    "name": "paperexec",
+    "source": "./plugins/claude-code",
+    "version": "0.0.1",
+    "description": "PaperExec: reproduce paper results and trace each claim to its evidence."
+  }]
+}

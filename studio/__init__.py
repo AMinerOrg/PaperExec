@@ -1,0 +1,1 @@
+"""Local PaperExec Web Studio."""

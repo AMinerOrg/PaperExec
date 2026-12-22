@@ -1,0 +1,10 @@
+{
+  "name": "paperexec",
+  "description": "PaperExec · 论文复现",
+  "plugins": [{
+    "name": "paperexec",
+    "source": "./plugins/zcode",
+    "version": "0.0.1",
+    "description": "从论文的图表和数值开始，记录实验、关联证据并检查交付。"
+  }]
+}

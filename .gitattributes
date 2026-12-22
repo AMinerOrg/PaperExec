@@ -1,0 +1,3 @@
+start-studio.sh text eol=lf
+start-studio.command text eol=lf
+start-studio.cmd text eol=crlf

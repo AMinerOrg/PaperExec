@@ -1,0 +1,10 @@
+{
+  "name": "paperexec",
+  "version": "0.0.1",
+  "description": "PaperExec: reproduce paper results, run experiments, and trace claims to evidence.",
+  "author": {
+    "name": "AMinerOrg"
+  },
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

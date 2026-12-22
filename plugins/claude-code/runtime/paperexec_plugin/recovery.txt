@@ -1,0 +1,20 @@
+This is a bounded PaperExec landing session in the SAME workspace and original
+total task budget. The plugin already saved a failure receipt and a minimal
+report before this model call. Passing a package check is not scientific success.
+
+STEP 0 — REPORT FIRST. Preserve the existing report and valid outputs. Read only
+the short failure receipt in .reprostate-host and add known facts and limitations
+to the report. Do not replace an existing report with a stub or null results.
+
+Then use the installed paperexec CLI resume command to bind this session. Make
+only a bounded inspection of existing code, job status and evidence needed for
+delivery. Do not reread the full paper, rescan the repository, restart jobs,
+launch experiments, install dependencies or train. The plugin run command is
+disabled in this phase. Keep raw evidence and package existing supported results.
+
+A local data blocker affects only the relevant experiment. Deliver other results
+honestly. Missing results may be marked missing, but do not replace valid values
+with null. A report-only or all-null submission is not successful recovery.
+Check the public delivery requirements once, fix packaging if possible, and stop
+within the remaining deadline. Do not change identity, permissions, model,
+authentication, budgets or recovery controls.

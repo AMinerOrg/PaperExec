@@ -1,0 +1,1 @@
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl#sha256=b6f70dde4aad8e4f92eddc17631408b6498ae9b0305829fa52fa7a17d0758a4c
